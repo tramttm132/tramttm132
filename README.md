@@ -1,16 +1,54 @@
-## Hi there 👋
 
-<!--
-**tramttm132/tramttm132** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Tran Thi Mai Tram
 
-Here are some ideas to get you started:
+## Senior Quality Control Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Quality Control Engineer specializing in
+Manual Testing and Automation Testing.
+
+I focus on delivering high-quality software
+through structured testing strategies,
+test automation, and continuous quality improvement.
+
+### Technical Skills
+
+**Manual Testing**
+- Functional Testing
+- Regression Testing
+- Exploratory Testing
+- Test Strategy & Test Planning
+- Risk-based Testing
+- Defect Management
+
+**Automation Testing**
+- Playwright
+- TypeScript / JavaScript
+- Page Object Model
+- Custom Fixtures
+- API Automation
+- Cross-browser Testing
+
+**Tools & Technologies**
+- Postman
+- SQL
+- Git / GitHub
+- GitHub Actions
+- Jira
+
+**Senior QC Competencies**
+- Test Strategy & Estimation
+- Automation Framework Design
+- Quality Metrics
+- Root Cause Analysis
+- Code Review & Mentoring
+
+### Featured Projects
+
+- E-commerce QA Automation Portfolio
+- Playwright Automation Framework
+- API Testing Portfolio
+
+### Contact
+
+- LinkedIn: https://www.linkedin.com/in/maitram1302/
+- Email: tramttm.132@gmail.com
